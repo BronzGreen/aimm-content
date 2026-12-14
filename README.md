@@ -6,8 +6,13 @@
 > versies, en complete modules. Gebruik ze als bouwstenen voor je eigen
 > curriculum en geef feedback. Lerenden volgen afgewerkte modules via BronzGreen Press.
 >
-> **Licentie:** wordt vastgesteld met de Landelijke Learning Lead; tot dan geldt
-> geen open licentie. Neem bij hergebruik contact op met BronzGreen.
+> **Licentie:** [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.nl)
+> (zie [`LICENSE`](./LICENSE)). Delen en bewerken mag, met naamsvermelding,
+> niet commercieel, onder dezelfde licentie. Naamsvermelding: *AIMM, AI Learning
+> Communities voor de technische industrie; gemaakt met de AIMM Curriculum
+> Pipeline van BronzGreen.* Wat uit een bron komt (citaten, figuren) houdt de
+> licentie van die bron; zie de bronvermelding bij elk object. Commercieel
+> gebruik: neem contact op met BronzGreen.
 
 ## Wat hier staat
 
